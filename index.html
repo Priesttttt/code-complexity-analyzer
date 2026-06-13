@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complexity Analyzer</title>
+
+    <link rel="stylesheet" href= "style.css">
+</head>
+<body>
+    <div class = "container">
+
+        <h1> Code Analyzer </h1>
+        <p> Estimate algorithimic complexity instantly</p>
+
+        <textarea 
+             id = "codeInput"
+             placeholder = "paste your code here... "
+        ></textarea>
+
+        <button id = analyzeBtn>
+              Analyze
+        </button>
+
+        <div class = "result"> 
+            <h2> Result </h2>
+
+            <p> 
+                   <strong> Time Complexity : </strong>
+                   <span id="timeResult">-<span>
+            </p>
+           
+            <p> 
+                   <strong> Space Complexity : </strong>
+                   <span id="spaceResult">-<span>
+            </p>
+           
+            <p> 
+                <strong> Reason: </strong>
+            </p>
+            
+            <ul id = "reasonList">
+                <li>-</li>
+            </ul>
+
+    </div>
+    </div>
+
+    <script src = "script.js"></script> 
+</body>
+</html>
